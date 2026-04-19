@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Innovation Management Revision · Imperial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="brand">
+        <div class="brand-logo">IC</div>
+        <div>
+          <span class="brand-title">Innovation Revision</span>
+          <span class="brand-sub">BUSI60034 · Imperial College</span>
+        </div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="streak-badge">&#x1f525; <span id="streak-count">0</span> day streak</div>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <span id="theme-icon">&#x1f319;</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile sidebar overlay -->
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">Innovation Mgmt</div>
+    <nav class="sidebar-nav">
+      <div class="nav-group-label">Study Modes</div>
+      <a href="#" class="nav-link active" data-section="framework-flashcards">
+        <span class="nav-icon">&#x1f0cf;</span>
+        Framework Flashcards
+        <span class="nav-badge" id="nav-due-badge" style="display:none">0</span>
+      </a>
+      <a href="#" class="nav-link" data-section="case-navigator">
+        <span class="nav-icon">&#x1f4c1;</span>
+        Case Navigator
+      </a>
+      <a href="#" class="nav-link" data-section="practice-mode">
+        <span class="nav-icon">&#x1f916;</span>
+        AI Practice Mode
+      </a>
+      <div class="nav-group-label">Reference</div>
+      <a href="#" class="nav-link" data-section="exam-questions">
+        <span class="nav-icon">&#x1f4dd;</span>
+        Exam Questions
+      </a>
+    </nav>
+    <div class="sidebar-footer">Innovation Management<br>BUSI60034 &middot; MSc &middot; 2025&ndash;26</div>
+  </aside>
+
+  <!-- Main content -->
+  <main class="main-content">
+
+    <!-- Section 1: Framework Flashcards -->
+    <section class="page active" data-page="framework-flashcards">
+      <div class="page-header">
+        <h1>Framework Flashcards</h1>
+        <p>Click a card to flip. Mark easy or hard to schedule spaced repetition.</p>
+      </div>
+      <div id="flashcards-root"></div>
+    </section>
+
+    <!-- Section 2: Case Navigator -->
+    <section class="page" data-page="case-navigator">
+      <div class="page-header">
+        <h1>Case Navigator</h1>
+        <p>Click a case to view key facts, framework applications, and exam angles.</p>
+      </div>
+      <div id="case-navigator-root"></div>
+    </section>
+
+    <!-- Section 3: AI Practice Mode -->
+    <section class="page" data-page="practice-mode">
+      <div class="page-header">
+        <h1>AI Practice Mode</h1>
+        <p>Select a case, write an answer, get examiner-style AI feedback.</p>
+      </div>
+      <div id="practice-mode-root"></div>
+    </section>
+
+    <!-- Section 4: Exam Questions -->
+    <section class="page" data-page="exam-questions">
+      <div class="page-header">
+        <h1>Exam Questions</h1>
+        <p>Past paper questions with case and framework tags.</p>
+      </div>
+      <div id="exam-questions-root"></div>
+    </section>
+
+  </main>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data -->
+  <script src="js/data/frameworks.js"></script>
+  <script src="js/data/cases.js"></script>
+  <script src="js/data/examQuestions.js"></script>
+  <!-- Modules -->
+  <script src="js/modules/flashcards.js"></script>
+  <script src="js/modules/caseNavigator.js"></script>
+  <script src="js/modules/practiceMode.js"></script>
+  <script src="js/modules/examQuestions.js"></script>
+  <!-- Bootstrap -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
